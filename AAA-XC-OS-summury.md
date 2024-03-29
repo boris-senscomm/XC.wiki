@@ -1,5 +1,8 @@
 ### 信创主要有3个OS 
 市占比例从大到小依次是UOS(统信） > KOS（麒麟） > NFS（方德）
+### 状态：
+![图片](https://github.com/boris-senscomm/XC/assets/145337199/64591fa2-e291-411c-a5bb-dd5b3ccbe3fa)
+
 ### os 主要信息：
 **UOS**
 * 地址：
