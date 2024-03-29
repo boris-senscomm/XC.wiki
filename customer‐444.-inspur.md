@@ -1,11 +1,11 @@
 * platform:飞腾 arm64 
-* os：kos + uos
+* os：kos + uos 4.19
 * 地址：北京市海淀区西北旺东路10号院东区20号楼
 * sales：benjamin
 * 接口人：于海洋 （微信联系）
 * 状态：给出自测报告后，sales 推动立项
 * module：v5.0
-* 驱动：v13
+* 驱动：kos 用v13 ,uos 用backport wifi.
 * 优先级：中
 * 目标：6/30 MP 
 * 重要时间节点： 4/8 给出testreport 
