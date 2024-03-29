@@ -10,4 +10,4 @@
 * 驱动：raw data 中
 * 优先级：高
 
-* raw data path: [Sw-host01\qra-sw\XC-boris\customer\greatwall](Sw-host01\qra-sw\XC-boris\customer\greatwall)
+* raw data path: [Sw-host01\qra-sw\XC-boris\customer\greatwall](SW-HOST01\qra-sw\XC-boris\customer\greatwall)
