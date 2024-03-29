@@ -1,11 +1,13 @@
-* platform:飞腾
+* platform:飞腾 arm64 
 * os：kos + uos
-* 地址：
-* 接口人：
-* 状态：
-* 当前进度：
-* module：
-* 驱动：
-* 优先级：
-* 目标：
-* 重要时间节点：
+* 地址：北京市海淀区西北旺东路10号院东区20号楼
+* sales：benjamin
+* 接口人：于海洋 （微信联系）
+* 状态：给出自测报告后，sales 推动立项
+* module：v5.0
+* 驱动：v13
+* 优先级：中
+* 目标：6/30 MP 
+* 重要时间节点： 4/8 给出testreport 
+* raw data path: [\\Sw-host01\qra-sw\XC-boris\customer\inspur](\\Sw-host01\qra-sw\XC-boris\customer\inspur)
+
