@@ -1,5 +1,5 @@
-* platform:飞腾
-* os：kos + uos
+* platform:飞腾D2000
+* os：kos
 * 地址：
 * 接口人：
 * 状态：
