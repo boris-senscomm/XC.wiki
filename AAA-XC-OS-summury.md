@@ -40,3 +40,4 @@
 * 重要时间节点：
 * image 路径:
 ### OS 软件特性：
+raw data path:  Q:\XC-boris\OS related
