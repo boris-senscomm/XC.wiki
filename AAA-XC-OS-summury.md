@@ -6,27 +6,31 @@
 ### os 主要信息：
 **UOS**
 * 地址：
-* 接口人：
-* 状态：
-* 当前进度：
-* module：
-* 驱动：
-* 优先级：
-* 目标：
-* 重要时间节点：
-* image 路径
+* 接口人：游志红（微信）
+* 状态：5.10 已经inbox 
+* module：v5.0
+* 驱动：v13
+* 优先级：合作伙伴，不是客户
+* 目标：inbox ,加入生态
+* 重要时间节点：无
+* image 路径 Q:\XC-boris\OS related
 
 **KOS**
-* 地址：
-* 接口人：
-* 状态：
+* 地址：北京市海淀区北四环中路9号银谷大厦11楼1117
+* 接口人：李志刚
+* 状态：inbox 
 * 当前进度：
-* module：
-* 驱动：
+
+> 1.   寄了两片module v5.0给kos 验证 --done
+> 2.   修完code 中checkpatch 扫描出来的错误 -- done 
+> 3.   kernel6.6 的适配 -- 进行中
+
+* module：v5.0
+* 驱动：v14
 * 优先级：
 * 目标：
 * 重要时间节点：
-* image 路径
+* image 路径 Q:\XC-boris\OS related
 
 **NFS**
 * 地址：
