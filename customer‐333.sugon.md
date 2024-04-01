@@ -14,4 +14,4 @@
 * 驱动：raw data 中
 * 优先级：中
 
-* raw data path: \\Sw-host01\qra-sw\XC-boris\customer\inspur
+* raw data path: \\Sw-host01\qra-sw\XC-boris\customer\sugon
