@@ -15,3 +15,5 @@
 
 * raw data path:\\Sw-host01\qra-sw\XC-boris\customer\inspur
 
+customer release folder: [浪潮inspur customer release](https://senscomm2.sharepoint.com/sites/Customers/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x01200006B802C3C49DA349A94B64DE57EC977E&id=%2Fsites%2FCustomers%2FShared%20Documents%2FPartners%26Customers%2F%E6%B5%AA%E6%BD%AEInspur&viewid=8fdd9d20%2D0671%2D4911%2D8469%2Dd81b94b11543)
+
