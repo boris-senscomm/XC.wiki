@@ -41,3 +41,15 @@
 * image 路径:
 ### OS 软件特性：
 raw data path:  Q:\XC-boris\OS related
+
+**UOS**
+image | kernel | 适配
+-- | -- | --
+1060 | 4.19 | backport
+1070 | 4.19 & 5.10 | backport  & 直接使用
+
+**KOS**
+image | kernel | 适配
+-- | -- | --
+2030 | 5.4 | 直接使用
+2403 | 5.15 | 直接使用
