@@ -11,7 +11,9 @@
 * module：v5.0
 * 驱动：
 
-> > kernel5.10使用13kernel4.19用backport driver：https://gitlab.senscomm.com/robbie.jin/uos-4.19-backport-wifi
+> > kernel5.10使用V13
+
+> > kernel4.19用backport driver：https://gitlab.senscomm.com/robbie.jin/uos-4.19-backport-wifi
 
 * 优先级：合作伙伴，不是客户
 * 目标：inbox ,加入生态
