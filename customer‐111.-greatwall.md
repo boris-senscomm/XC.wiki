@@ -11,7 +11,7 @@
 * 目标：推动长城立项，并于6/30 MP 
 * 重要时间节点：
 * 当前状态：请长城同事测试,长城并QA还未测试
-* 工程待完成事项：gpio 控制rf 要等v14 版本验证，最迟下周出v14 driver。
+* 工程待完成事项：gpio 控制rf 要功能做完，但是等v14 版本给客户，最迟下周出v14 driver。
 * 驱动：
 
 * raw data path [SW-HOST01\qra-sw\XC-boris\customer\greatwall](\\SW-HOST01\qra-sw\XC-boris\customer\greatwall)
