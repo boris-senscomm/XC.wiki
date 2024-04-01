@@ -1,9 +1,12 @@
+**BACKGROUND**
 * platform:海光
 * CPU arch：X86
 * os：kos + uos4.19 + NFS
 * 地址：天津市
 * sales：benjamin
 * 接口人：高文林 （微信联系）
+
+**UPDATE**
 * 目标：6/30 MP 
 * 重要时间节点：已做完MP 测试，等windows 驱动
 * 当前状态：等windows 驱动
