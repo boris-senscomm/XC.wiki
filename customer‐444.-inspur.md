@@ -13,5 +13,5 @@
 * 驱动：kos 用v13 ,uos 用backport wifi.
 * 优先级：中
 
-* raw data path: [\\Sw-host01\qra-sw\XC-boris\customer\inspur](\\Sw-host01\qra-sw\XC-boris\customer\inspur)
+* raw data path:\\Sw-host01\qra-sw\XC-boris\customer\inspur
 
