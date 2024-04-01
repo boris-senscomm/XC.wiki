@@ -1,4 +1,4 @@
-* platform:海光
+* platform:
 * CPU arch：X86
 * os：kos + uos
 * 地址：
