@@ -5,7 +5,7 @@
 
 ### os 主要信息：
 **UOS**
-* 地址：
+* 地址：北京市北京经济技术开发区科谷一街10号院12号楼18层
 * 接口人：游志红（微信）
 * 状态：5.10 已经inbox 
 * module：v5.0
@@ -33,16 +33,14 @@
 * image 路径 Q:\XC-boris\OS related
 
 **NFS**
-* 地址：
-* 接口人：
-* 状态：
-* 当前进度：
-* module：
-* 驱动：
-* 优先级：
-* 目标：
-* 重要时间节点：
-* image 路径:
+* 地址：深圳
+* 接口人：街道的风
+* 状态：inbox
+* 当前进度：inbox
+* module：v5.10
+* 驱动：V13
+* 优先级：低
+* image 路径:Q:\XC-boris\OS related
 ### OS 软件特性：
 raw data path:  Q:\XC-boris\OS related
 
