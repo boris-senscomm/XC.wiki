@@ -59,5 +59,5 @@ image | kernel | 适配
 
 image | kernel | 适配
 -- | -- | --
-s210 | 5 | mac80211使用的v5.7
+s210 | 5.10 | 直接使用
 
