@@ -8,7 +8,8 @@
 
 **UPDATE**
 * 目标：6/30 MP 
-* 重要时间节点：已做完MP 测试，等windows 驱动
+* 重要时间节点：已做完MP 测试
+    具体有：4个机型（T40,T40P,T40M,M40)，3个os(uos,kos,nfs)
 * 当前状态：等windows 驱动
 * module：v4.0 (基于A1 4.0 验证完成）
 * 驱动：raw data 中
