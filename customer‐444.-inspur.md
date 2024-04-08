@@ -8,7 +8,7 @@
 ******UPDATE******
 * 目标：6/30 MP 
 * 重要时间节点： 4/8 给出testreport ，给出自测报告后，sales 推动立项
-* 当前状态：QRA 正在测试中.
+* 当前状态：report 已经给出，留一台pc ，解bug.
 * module：v5.0
 * 驱动：kos 用v13 ,uos 用backport wifi.
 * 优先级：中
