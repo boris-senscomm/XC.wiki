@@ -9,7 +9,7 @@
 * 接口人：游志红（微信）
 * 状态：5.10 已经inbox 
 * module：v5.0
-* 驱动：
+
 
 > > kernel5.10使用V13
 
@@ -19,6 +19,7 @@
 * 目标：inbox ,加入生态
 * 重要时间节点：无
 * image 路径 Q:\XC-boris\OS related
+* uos kernel 4.19 适配sop ： Q:\XC-boris\OS related\UOS4.19适配SOP
 
 **KOS**
 * 地址：北京市海淀区北四环中路9号银谷大厦11楼1117
